@@ -1,0 +1,47 @@
+@media (min-width: 1024px) {
+    .card-grid {
+        display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.card{
+    gap: 20px;
+    padding: 100px;
+    border: 1px solid #ccc;
+    flex: column;
+    flex-direction: column;
+}
+
+button {
+    background-color: #ffffff;
+    color: #000000;
+    border: line;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    color: #000000;
+}
+
+footer {
+    color: #000000;
+    text-align: center;
+    position:fixed;
+    bottom:0;
+    left:0;
+    width:100%;
+
+}
